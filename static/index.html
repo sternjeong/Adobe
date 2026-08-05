@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>Photo Retouch</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <h1>사진 보정</h1>
+
+    <div class="controls">
+      <input type="file" id="fileInput" accept="image/jpeg,image/png" />
+      <select id="caseSelect"></select>
+      <button id="applyButton" disabled>적용</button>
+    </div>
+
+    <p id="statusMessage" class="status"></p>
+
+    <div class="preview">
+      <div class="preview-pane">
+        <h2>원본</h2>
+        <img id="originalPreview" alt="원본 미리보기" />
+      </div>
+      <div class="preview-pane">
+        <h2>보정본</h2>
+        <img id="resultPreview" alt="보정본 미리보기" />
+        <a id="downloadLink" href="#" download="retouched.png" style="display:none">다운로드</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
